@@ -1,5 +1,6 @@
 {
   "dependencies": {
-    "@openai/agents": "^0.1.2"
+    "@openai/agents": "^0.1.2",
+    "@playwright/mcp": "^0.0.37"
   }
 }

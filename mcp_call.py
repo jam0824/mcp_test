@@ -37,6 +37,7 @@ def call_brave_agent(query: str) -> str:
     return data["output"]
 
 if __name__ == "__main__":
+    # ans = call_brave_agent("https://news.ycombinator.com にアクセスして、'new' を開いてタイトルを3件教えて。そのあと30秒待って")
     ans = call_brave_agent("超魔界村について調べて")
     print("=== Python received ===")
     print(ans)

@@ -1,3 +1,4 @@
 mcp_test/
 node_modules/
+playwright-profile/
 package-lock.json
